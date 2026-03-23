@@ -1,0 +1,431 @@
+[0.135s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.135s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=16, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7e6e47aa1310>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7e6e47aa0c80>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7e6e47aa0c80>>, mixin_verb=('build',))
+[0.182s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.182s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.182s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.182s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.182s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.182s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.182s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/pranav/ros2_ws'
+[0.183s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.183s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.183s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.183s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.183s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.183s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.183s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.183s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.183s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.215s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.215s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.215s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.215s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.215s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.216s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.216s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.216s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.216s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.216s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.216s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.216s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.216s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.216s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.216s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.216s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(src/learning_tf2_py) by extensions ['ignore', 'ignore_ament_install']
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(src/learning_tf2_py) by extension 'ignore'
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(src/learning_tf2_py) by extension 'ignore_ament_install'
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(src/learning_tf2_py) by extensions ['colcon_pkg']
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(src/learning_tf2_py) by extension 'colcon_pkg'
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(src/learning_tf2_py) by extensions ['colcon_meta']
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(src/learning_tf2_py) by extension 'colcon_meta'
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(src/learning_tf2_py) by extensions ['ros']
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(src/learning_tf2_py) by extension 'ros'
+[0.220s] DEBUG:colcon.colcon_core.package_identification:Package 'src/learning_tf2_py' with type 'ros.ament_python' and name 'learning_tf2_py'
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_py_pkg) by extensions ['ignore', 'ignore_ament_install']
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_py_pkg) by extension 'ignore'
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_py_pkg) by extension 'ignore_ament_install'
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_py_pkg) by extensions ['colcon_pkg']
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_py_pkg) by extension 'colcon_pkg'
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_py_pkg) by extensions ['colcon_meta']
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_py_pkg) by extension 'colcon_meta'
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_py_pkg) by extensions ['ros']
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_py_pkg) by extension 'ros'
+[0.222s] DEBUG:colcon.colcon_core.package_identification:Package 'src/my_py_pkg' with type 'ros.ament_python' and name 'my_py_pkg'
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_bringup) by extensions ['ignore', 'ignore_ament_install']
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_bringup) by extension 'ignore'
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_bringup) by extension 'ignore_ament_install'
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_bringup) by extensions ['colcon_pkg']
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_bringup) by extension 'colcon_pkg'
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_bringup) by extensions ['colcon_meta']
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_bringup) by extension 'colcon_meta'
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_bringup) by extensions ['ros']
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_bringup) by extension 'ros'
+[0.223s] DEBUG:colcon.colcon_core.package_identification:Package 'src/my_robot_bringup' with type 'ros.ament_cmake' and name 'my_robot_bringup'
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_description) by extensions ['ignore', 'ignore_ament_install']
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_description) by extension 'ignore'
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_description) by extension 'ignore_ament_install'
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_description) by extensions ['colcon_pkg']
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_description) by extension 'colcon_pkg'
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_description) by extensions ['colcon_meta']
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_description) by extension 'colcon_meta'
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_description) by extensions ['ros']
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_description) by extension 'ros'
+[0.224s] DEBUG:colcon.colcon_core.package_identification:Package 'src/my_robot_description' with type 'ros.ament_cmake' and name 'my_robot_description'
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_interfaces) by extensions ['ignore', 'ignore_ament_install']
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_interfaces) by extension 'ignore'
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_interfaces) by extension 'ignore_ament_install'
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_interfaces) by extensions ['colcon_pkg']
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_interfaces) by extension 'colcon_pkg'
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_interfaces) by extensions ['colcon_meta']
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_interfaces) by extension 'colcon_meta'
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_interfaces) by extensions ['ros']
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_interfaces) by extension 'ros'
+[0.225s] DEBUG:colcon.colcon_core.package_identification:Package 'src/my_robot_interfaces' with type 'ros.ament_cmake' and name 'my_robot_interfaces'
+[0.225s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlesim_catch_them_all) by extensions ['ignore', 'ignore_ament_install']
+[0.225s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlesim_catch_them_all) by extension 'ignore'
+[0.225s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlesim_catch_them_all) by extension 'ignore_ament_install'
+[0.225s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlesim_catch_them_all) by extensions ['colcon_pkg']
+[0.225s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlesim_catch_them_all) by extension 'colcon_pkg'
+[0.225s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlesim_catch_them_all) by extensions ['colcon_meta']
+[0.225s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlesim_catch_them_all) by extension 'colcon_meta'
+[0.225s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlesim_catch_them_all) by extensions ['ros']
+[0.225s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlesim_catch_them_all) by extension 'ros'
+[0.226s] DEBUG:colcon.colcon_core.package_identification:Package 'src/turtlesim_catch_them_all' with type 'ros.ament_python' and name 'turtlesim_catch_them_all'
+[0.226s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.226s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.226s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.226s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.226s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.249s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.249s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.252s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 6 installed packages in /home/pranav/ros2_ws/install
+[0.254s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 292 installed packages in /opt/ros/jazzy
+[0.255s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.300s] Level 5:colcon.colcon_core.verb:set package 'learning_tf2_py' build argument 'cmake_args' from command line to 'None'
+[0.300s] Level 5:colcon.colcon_core.verb:set package 'learning_tf2_py' build argument 'cmake_target' from command line to 'None'
+[0.300s] Level 5:colcon.colcon_core.verb:set package 'learning_tf2_py' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.300s] Level 5:colcon.colcon_core.verb:set package 'learning_tf2_py' build argument 'cmake_clean_cache' from command line to 'False'
+[0.300s] Level 5:colcon.colcon_core.verb:set package 'learning_tf2_py' build argument 'cmake_clean_first' from command line to 'False'
+[0.300s] Level 5:colcon.colcon_core.verb:set package 'learning_tf2_py' build argument 'cmake_force_configure' from command line to 'False'
+[0.300s] Level 5:colcon.colcon_core.verb:set package 'learning_tf2_py' build argument 'ament_cmake_args' from command line to 'None'
+[0.300s] Level 5:colcon.colcon_core.verb:set package 'learning_tf2_py' build argument 'catkin_cmake_args' from command line to 'None'
+[0.300s] Level 5:colcon.colcon_core.verb:set package 'learning_tf2_py' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.300s] DEBUG:colcon.colcon_core.verb:Building package 'learning_tf2_py' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/pranav/ros2_ws/build/learning_tf2_py', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/pranav/ros2_ws/install/learning_tf2_py', 'merge_install': False, 'path': '/home/pranav/ros2_ws/src/learning_tf2_py', 'symlink_install': False, 'test_result_base': None}
+[0.300s] Level 5:colcon.colcon_core.verb:set package 'my_robot_description' build argument 'cmake_args' from command line to 'None'
+[0.300s] Level 5:colcon.colcon_core.verb:set package 'my_robot_description' build argument 'cmake_target' from command line to 'None'
+[0.300s] Level 5:colcon.colcon_core.verb:set package 'my_robot_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.300s] Level 5:colcon.colcon_core.verb:set package 'my_robot_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.300s] Level 5:colcon.colcon_core.verb:set package 'my_robot_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.300s] Level 5:colcon.colcon_core.verb:set package 'my_robot_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.300s] Level 5:colcon.colcon_core.verb:set package 'my_robot_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.300s] Level 5:colcon.colcon_core.verb:set package 'my_robot_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.301s] Level 5:colcon.colcon_core.verb:set package 'my_robot_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.301s] DEBUG:colcon.colcon_core.verb:Building package 'my_robot_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/pranav/ros2_ws/build/my_robot_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/pranav/ros2_ws/install/my_robot_description', 'merge_install': False, 'path': '/home/pranav/ros2_ws/src/my_robot_description', 'symlink_install': False, 'test_result_base': None}
+[0.301s] Level 5:colcon.colcon_core.verb:set package 'my_robot_interfaces' build argument 'cmake_args' from command line to 'None'
+[0.301s] Level 5:colcon.colcon_core.verb:set package 'my_robot_interfaces' build argument 'cmake_target' from command line to 'None'
+[0.301s] Level 5:colcon.colcon_core.verb:set package 'my_robot_interfaces' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.301s] Level 5:colcon.colcon_core.verb:set package 'my_robot_interfaces' build argument 'cmake_clean_cache' from command line to 'False'
+[0.301s] Level 5:colcon.colcon_core.verb:set package 'my_robot_interfaces' build argument 'cmake_clean_first' from command line to 'False'
+[0.301s] Level 5:colcon.colcon_core.verb:set package 'my_robot_interfaces' build argument 'cmake_force_configure' from command line to 'False'
+[0.301s] Level 5:colcon.colcon_core.verb:set package 'my_robot_interfaces' build argument 'ament_cmake_args' from command line to 'None'
+[0.301s] Level 5:colcon.colcon_core.verb:set package 'my_robot_interfaces' build argument 'catkin_cmake_args' from command line to 'None'
+[0.301s] Level 5:colcon.colcon_core.verb:set package 'my_robot_interfaces' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.301s] DEBUG:colcon.colcon_core.verb:Building package 'my_robot_interfaces' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/pranav/ros2_ws/build/my_robot_interfaces', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/pranav/ros2_ws/install/my_robot_interfaces', 'merge_install': False, 'path': '/home/pranav/ros2_ws/src/my_robot_interfaces', 'symlink_install': False, 'test_result_base': None}
+[0.301s] Level 5:colcon.colcon_core.verb:set package 'my_py_pkg' build argument 'cmake_args' from command line to 'None'
+[0.301s] Level 5:colcon.colcon_core.verb:set package 'my_py_pkg' build argument 'cmake_target' from command line to 'None'
+[0.301s] Level 5:colcon.colcon_core.verb:set package 'my_py_pkg' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.301s] Level 5:colcon.colcon_core.verb:set package 'my_py_pkg' build argument 'cmake_clean_cache' from command line to 'False'
+[0.301s] Level 5:colcon.colcon_core.verb:set package 'my_py_pkg' build argument 'cmake_clean_first' from command line to 'False'
+[0.301s] Level 5:colcon.colcon_core.verb:set package 'my_py_pkg' build argument 'cmake_force_configure' from command line to 'False'
+[0.301s] Level 5:colcon.colcon_core.verb:set package 'my_py_pkg' build argument 'ament_cmake_args' from command line to 'None'
+[0.301s] Level 5:colcon.colcon_core.verb:set package 'my_py_pkg' build argument 'catkin_cmake_args' from command line to 'None'
+[0.301s] Level 5:colcon.colcon_core.verb:set package 'my_py_pkg' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.301s] DEBUG:colcon.colcon_core.verb:Building package 'my_py_pkg' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/pranav/ros2_ws/build/my_py_pkg', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/pranav/ros2_ws/install/my_py_pkg', 'merge_install': False, 'path': '/home/pranav/ros2_ws/src/my_py_pkg', 'symlink_install': False, 'test_result_base': None}
+[0.302s] Level 5:colcon.colcon_core.verb:set package 'turtlesim_catch_them_all' build argument 'cmake_args' from command line to 'None'
+[0.302s] Level 5:colcon.colcon_core.verb:set package 'turtlesim_catch_them_all' build argument 'cmake_target' from command line to 'None'
+[0.302s] Level 5:colcon.colcon_core.verb:set package 'turtlesim_catch_them_all' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.302s] Level 5:colcon.colcon_core.verb:set package 'turtlesim_catch_them_all' build argument 'cmake_clean_cache' from command line to 'False'
+[0.302s] Level 5:colcon.colcon_core.verb:set package 'turtlesim_catch_them_all' build argument 'cmake_clean_first' from command line to 'False'
+[0.302s] Level 5:colcon.colcon_core.verb:set package 'turtlesim_catch_them_all' build argument 'cmake_force_configure' from command line to 'False'
+[0.302s] Level 5:colcon.colcon_core.verb:set package 'turtlesim_catch_them_all' build argument 'ament_cmake_args' from command line to 'None'
+[0.302s] Level 5:colcon.colcon_core.verb:set package 'turtlesim_catch_them_all' build argument 'catkin_cmake_args' from command line to 'None'
+[0.302s] Level 5:colcon.colcon_core.verb:set package 'turtlesim_catch_them_all' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.302s] DEBUG:colcon.colcon_core.verb:Building package 'turtlesim_catch_them_all' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/pranav/ros2_ws/build/turtlesim_catch_them_all', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/pranav/ros2_ws/install/turtlesim_catch_them_all', 'merge_install': False, 'path': '/home/pranav/ros2_ws/src/turtlesim_catch_them_all', 'symlink_install': False, 'test_result_base': None}
+[0.302s] Level 5:colcon.colcon_core.verb:set package 'my_robot_bringup' build argument 'cmake_args' from command line to 'None'
+[0.302s] Level 5:colcon.colcon_core.verb:set package 'my_robot_bringup' build argument 'cmake_target' from command line to 'None'
+[0.302s] Level 5:colcon.colcon_core.verb:set package 'my_robot_bringup' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.302s] Level 5:colcon.colcon_core.verb:set package 'my_robot_bringup' build argument 'cmake_clean_cache' from command line to 'False'
+[0.302s] Level 5:colcon.colcon_core.verb:set package 'my_robot_bringup' build argument 'cmake_clean_first' from command line to 'False'
+[0.302s] Level 5:colcon.colcon_core.verb:set package 'my_robot_bringup' build argument 'cmake_force_configure' from command line to 'False'
+[0.302s] Level 5:colcon.colcon_core.verb:set package 'my_robot_bringup' build argument 'ament_cmake_args' from command line to 'None'
+[0.302s] Level 5:colcon.colcon_core.verb:set package 'my_robot_bringup' build argument 'catkin_cmake_args' from command line to 'None'
+[0.302s] Level 5:colcon.colcon_core.verb:set package 'my_robot_bringup' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.302s] DEBUG:colcon.colcon_core.verb:Building package 'my_robot_bringup' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/pranav/ros2_ws/build/my_robot_bringup', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/pranav/ros2_ws/install/my_robot_bringup', 'merge_install': False, 'path': '/home/pranav/ros2_ws/src/my_robot_bringup', 'symlink_install': False, 'test_result_base': None}
+[0.303s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.304s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.304s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/pranav/ros2_ws/src/my_robot_interfaces' with build type 'ament_cmake'
+[0.304s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/pranav/ros2_ws/src/my_robot_interfaces'
+[0.307s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.308s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.308s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.312s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/pranav/ros2_ws/src/learning_tf2_py' with build type 'ament_python'
+[0.312s] Level 1:colcon.colcon_core.shell:create_environment_hook('learning_tf2_py', 'ament_prefix_path')
+[0.312s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/pranav/ros2_ws/install/learning_tf2_py/share/learning_tf2_py/hook/ament_prefix_path.ps1'
+[0.313s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/pranav/ros2_ws/install/learning_tf2_py/share/learning_tf2_py/hook/ament_prefix_path.dsv'
+[0.314s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/pranav/ros2_ws/install/learning_tf2_py/share/learning_tf2_py/hook/ament_prefix_path.sh'
+[0.314s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.314s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.318s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/pranav/ros2_ws/src/my_robot_description' with build type 'ament_cmake'
+[0.318s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/pranav/ros2_ws/src/my_robot_description'
+[0.318s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.318s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.327s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/pranav/ros2_ws/build/my_robot_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pranav/ros2_ws/install/turtlesim_catch_them_all:/home/pranav/ros2_ws/install/my_py_pkg:/home/pranav/ros2_ws/install/learning_tf2_py:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/pranav/ros2_ws/build/my_robot_interfaces -- -j16 -l16
+[0.593s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/pranav/ros2_ws/src/learning_tf2_py'
+[0.593s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.593s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.604s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/pranav/ros2_ws/build/my_robot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pranav/ros2_ws/install/turtlesim_catch_them_all:/home/pranav/ros2_ws/install/my_py_pkg:/home/pranav/ros2_ws/install/learning_tf2_py:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/pranav/ros2_ws/build/my_robot_description -- -j16 -l16
+[0.648s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/pranav/ros2_ws/build/my_robot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pranav/ros2_ws/install/turtlesim_catch_them_all:/home/pranav/ros2_ws/install/my_py_pkg:/home/pranav/ros2_ws/install/learning_tf2_py:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/pranav/ros2_ws/build/my_robot_description -- -j16 -l16
+[0.659s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/pranav/ros2_ws/build/my_robot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pranav/ros2_ws/install/turtlesim_catch_them_all:/home/pranav/ros2_ws/install/my_py_pkg:/home/pranav/ros2_ws/install/learning_tf2_py:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/pranav/ros2_ws/build/my_robot_description
+[0.685s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_robot_description)
+[0.686s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/pranav/ros2_ws/build/my_robot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pranav/ros2_ws/install/turtlesim_catch_them_all:/home/pranav/ros2_ws/install/my_py_pkg:/home/pranav/ros2_ws/install/learning_tf2_py:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/pranav/ros2_ws/build/my_robot_description
+[0.689s] Level 1:colcon.colcon_core.environment:checking '/home/pranav/ros2_ws/install/my_robot_description' for CMake module files
+[0.690s] Level 1:colcon.colcon_core.environment:checking '/home/pranav/ros2_ws/install/my_robot_description' for CMake config files
+[0.690s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_robot_description', 'cmake_prefix_path')
+[0.690s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/pranav/ros2_ws/install/my_robot_description/share/my_robot_description/hook/cmake_prefix_path.ps1'
+[0.691s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/pranav/ros2_ws/install/my_robot_description/share/my_robot_description/hook/cmake_prefix_path.dsv'
+[0.691s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/pranav/ros2_ws/install/my_robot_description/share/my_robot_description/hook/cmake_prefix_path.sh'
+[0.692s] Level 1:colcon.colcon_core.environment:checking '/home/pranav/ros2_ws/install/my_robot_description/bin'
+[0.692s] Level 1:colcon.colcon_core.environment:checking '/home/pranav/ros2_ws/install/my_robot_description/lib/pkgconfig/my_robot_description.pc'
+[0.692s] Level 1:colcon.colcon_core.environment:checking '/home/pranav/ros2_ws/install/my_robot_description/lib/python3.12/site-packages'
+[0.693s] Level 1:colcon.colcon_core.environment:checking '/home/pranav/ros2_ws/install/my_robot_description/bin'
+[0.693s] INFO:colcon.colcon_core.shell:Creating package script '/home/pranav/ros2_ws/install/my_robot_description/share/my_robot_description/package.ps1'
+[0.694s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/pranav/ros2_ws/install/my_robot_description/share/my_robot_description/package.dsv'
+[0.695s] INFO:colcon.colcon_core.shell:Creating package script '/home/pranav/ros2_ws/install/my_robot_description/share/my_robot_description/package.sh'
+[0.696s] INFO:colcon.colcon_core.shell:Creating package script '/home/pranav/ros2_ws/install/my_robot_description/share/my_robot_description/package.bash'
+[0.696s] INFO:colcon.colcon_core.shell:Creating package script '/home/pranav/ros2_ws/install/my_robot_description/share/my_robot_description/package.zsh'
+[0.697s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/pranav/ros2_ws/install/my_robot_description/share/colcon-core/packages/my_robot_description)
+[0.698s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_robot_description)
+[0.698s] Level 1:colcon.colcon_core.environment:checking '/home/pranav/ros2_ws/install/my_robot_description' for CMake module files
+[0.698s] Level 1:colcon.colcon_core.environment:checking '/home/pranav/ros2_ws/install/my_robot_description' for CMake config files
+[0.698s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_robot_description', 'cmake_prefix_path')
+[0.698s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/pranav/ros2_ws/install/my_robot_description/share/my_robot_description/hook/cmake_prefix_path.ps1'
+[0.699s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/pranav/ros2_ws/install/my_robot_description/share/my_robot_description/hook/cmake_prefix_path.dsv'
+[0.699s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/pranav/ros2_ws/install/my_robot_description/share/my_robot_description/hook/cmake_prefix_path.sh'
+[0.700s] Level 1:colcon.colcon_core.environment:checking '/home/pranav/ros2_ws/install/my_robot_description/bin'
+[0.700s] Level 1:colcon.colcon_core.environment:checking '/home/pranav/ros2_ws/install/my_robot_description/lib/pkgconfig/my_robot_description.pc'
+[0.700s] Level 1:colcon.colcon_core.environment:checking '/home/pranav/ros2_ws/install/my_robot_description/lib/python3.12/site-packages'
+[0.700s] Level 1:colcon.colcon_core.environment:checking '/home/pranav/ros2_ws/install/my_robot_description/bin'
+[0.701s] INFO:colcon.colcon_core.shell:Creating package script '/home/pranav/ros2_ws/install/my_robot_description/share/my_robot_description/package.ps1'
+[0.701s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/pranav/ros2_ws/install/my_robot_description/share/my_robot_description/package.dsv'
+[0.702s] INFO:colcon.colcon_core.shell:Creating package script '/home/pranav/ros2_ws/install/my_robot_description/share/my_robot_description/package.sh'
+[0.702s] INFO:colcon.colcon_core.shell:Creating package script '/home/pranav/ros2_ws/install/my_robot_description/share/my_robot_description/package.bash'
+[0.702s] INFO:colcon.colcon_core.shell:Creating package script '/home/pranav/ros2_ws/install/my_robot_description/share/my_robot_description/package.zsh'
+[0.703s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/pranav/ros2_ws/install/my_robot_description/share/colcon-core/packages/my_robot_description)
+[0.809s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/pranav/ros2_ws/build/my_robot_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pranav/ros2_ws/install/turtlesim_catch_them_all:/home/pranav/ros2_ws/install/my_py_pkg:/home/pranav/ros2_ws/install/learning_tf2_py:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/pranav/ros2_ws/build/my_robot_interfaces -- -j16 -l16
+[0.811s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/pranav/ros2_ws/build/my_robot_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pranav/ros2_ws/install/turtlesim_catch_them_all:/home/pranav/ros2_ws/install/my_py_pkg:/home/pranav/ros2_ws/install/learning_tf2_py:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/pranav/ros2_ws/build/my_robot_interfaces
+[0.938s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_robot_interfaces)
+[0.939s] Level 1:colcon.colcon_core.environment:checking '/home/pranav/ros2_ws/install/my_robot_interfaces' for CMake module files
+[0.939s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/pranav/ros2_ws/build/my_robot_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pranav/ros2_ws/install/turtlesim_catch_them_all:/home/pranav/ros2_ws/install/my_py_pkg:/home/pranav/ros2_ws/install/learning_tf2_py:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/pranav/ros2_ws/build/my_robot_interfaces
+[0.940s] Level 1:colcon.colcon_core.environment:checking '/home/pranav/ros2_ws/install/my_robot_interfaces' for CMake config files
+[0.941s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_robot_interfaces', 'cmake_prefix_path')
+[0.941s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/pranav/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/hook/cmake_prefix_path.ps1'
+[0.942s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/pranav/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/hook/cmake_prefix_path.dsv'
+[0.943s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/pranav/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/hook/cmake_prefix_path.sh'
+[0.943s] Level 1:colcon.colcon_core.environment:checking '/home/pranav/ros2_ws/install/my_robot_interfaces/lib'
+[0.944s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_robot_interfaces', 'ld_library_path_lib')
+[0.944s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/pranav/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/hook/ld_library_path_lib.ps1'
+[0.945s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/pranav/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/hook/ld_library_path_lib.dsv'
+[0.945s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/pranav/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/hook/ld_library_path_lib.sh'
+[0.945s] Level 1:colcon.colcon_core.environment:checking '/home/pranav/ros2_ws/install/my_robot_interfaces/bin'
+[0.946s] Level 1:colcon.colcon_core.environment:checking '/home/pranav/ros2_ws/install/my_robot_interfaces/lib/pkgconfig/my_robot_interfaces.pc'
+[0.946s] Level 1:colcon.colcon_core.environment:checking '/home/pranav/ros2_ws/install/my_robot_interfaces/lib/python3.12/site-packages'
+[0.946s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_robot_interfaces', 'pythonpath')
+[0.946s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/pranav/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/hook/pythonpath.ps1'
+[0.947s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/pranav/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/hook/pythonpath.dsv'
+[0.947s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/pranav/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/hook/pythonpath.sh'
+[0.948s] Level 1:colcon.colcon_core.environment:checking '/home/pranav/ros2_ws/install/my_robot_interfaces/bin'
+[0.948s] INFO:colcon.colcon_core.shell:Creating package script '/home/pranav/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/package.ps1'
+[0.949s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/pranav/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/package.dsv'
+[0.949s] INFO:colcon.colcon_core.shell:Creating package script '/home/pranav/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/package.sh'
+[0.950s] INFO:colcon.colcon_core.shell:Creating package script '/home/pranav/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/package.bash'
+[0.950s] INFO:colcon.colcon_core.shell:Creating package script '/home/pranav/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/package.zsh'
+[0.950s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/pranav/ros2_ws/install/my_robot_interfaces/share/colcon-core/packages/my_robot_interfaces)
+[0.951s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_robot_interfaces)
+[0.951s] Level 1:colcon.colcon_core.environment:checking '/home/pranav/ros2_ws/install/my_robot_interfaces' for CMake module files
+[0.952s] Level 1:colcon.colcon_core.environment:checking '/home/pranav/ros2_ws/install/my_robot_interfaces' for CMake config files
+[0.952s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_robot_interfaces', 'cmake_prefix_path')
+[0.953s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/pranav/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/hook/cmake_prefix_path.ps1'
+[0.953s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/pranav/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/hook/cmake_prefix_path.dsv'
+[0.953s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/pranav/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/hook/cmake_prefix_path.sh'
+[0.954s] Level 1:colcon.colcon_core.environment:checking '/home/pranav/ros2_ws/install/my_robot_interfaces/lib'
+[0.954s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_robot_interfaces', 'ld_library_path_lib')
+[0.954s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/pranav/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/hook/ld_library_path_lib.ps1'
+[0.954s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/pranav/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/hook/ld_library_path_lib.dsv'
+[0.955s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/pranav/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/hook/ld_library_path_lib.sh'
+[0.955s] Level 1:colcon.colcon_core.environment:checking '/home/pranav/ros2_ws/install/my_robot_interfaces/bin'
+[0.955s] Level 1:colcon.colcon_core.environment:checking '/home/pranav/ros2_ws/install/my_robot_interfaces/lib/pkgconfig/my_robot_interfaces.pc'
+[0.955s] Level 1:colcon.colcon_core.environment:checking '/home/pranav/ros2_ws/install/my_robot_interfaces/lib/python3.12/site-packages'
+[0.956s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_robot_interfaces', 'pythonpath')
+[0.956s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/pranav/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/hook/pythonpath.ps1'
+[0.956s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/pranav/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/hook/pythonpath.dsv'
+[0.956s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/pranav/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/hook/pythonpath.sh'
+[0.957s] Level 1:colcon.colcon_core.environment:checking '/home/pranav/ros2_ws/install/my_robot_interfaces/bin'
+[0.957s] INFO:colcon.colcon_core.shell:Creating package script '/home/pranav/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/package.ps1'
+[0.958s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/pranav/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/package.dsv'
+[0.959s] INFO:colcon.colcon_core.shell:Creating package script '/home/pranav/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/package.sh'
+[0.959s] INFO:colcon.colcon_core.shell:Creating package script '/home/pranav/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/package.bash'
+[0.960s] INFO:colcon.colcon_core.shell:Creating package script '/home/pranav/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/package.zsh'
+[0.960s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/pranav/ros2_ws/install/my_robot_interfaces/share/colcon-core/packages/my_robot_interfaces)
+[0.960s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/pranav/ros2_ws/src/my_py_pkg' with build type 'ament_python'
+[0.960s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_py_pkg', 'ament_prefix_path')
+[0.961s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/pranav/ros2_ws/install/my_py_pkg/share/my_py_pkg/hook/ament_prefix_path.ps1'
+[0.961s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/pranav/ros2_ws/install/my_py_pkg/share/my_py_pkg/hook/ament_prefix_path.dsv'
+[0.962s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/pranav/ros2_ws/install/my_py_pkg/share/my_py_pkg/hook/ament_prefix_path.sh'
+[0.962s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.963s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.966s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/pranav/ros2_ws/src/turtlesim_catch_them_all' with build type 'ament_python'
+[0.967s] Level 1:colcon.colcon_core.shell:create_environment_hook('turtlesim_catch_them_all', 'ament_prefix_path')
+[0.967s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/pranav/ros2_ws/install/turtlesim_catch_them_all/share/turtlesim_catch_them_all/hook/ament_prefix_path.ps1'
+[0.967s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/pranav/ros2_ws/install/turtlesim_catch_them_all/share/turtlesim_catch_them_all/hook/ament_prefix_path.dsv'
+[0.968s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/pranav/ros2_ws/install/turtlesim_catch_them_all/share/turtlesim_catch_them_all/hook/ament_prefix_path.sh'
+[0.968s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.968s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.227s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/pranav/ros2_ws/src/my_py_pkg'
+[1.228s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.228s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.463s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/pranav/ros2_ws/src/turtlesim_catch_them_all'
+[1.464s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.464s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.472s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/pranav/ros2_ws/src/learning_tf2_py': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/pranav/ros2_ws/build/learning_tf2_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pranav/ros2_ws/install/learning_tf2_py/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/learning_tf2_py build --build-base /home/pranav/ros2_ws/build/learning_tf2_py/build install --record /home/pranav/ros2_ws/build/learning_tf2_py/install.log --single-version-externally-managed install_data
+[2.006s] Level 1:colcon.colcon_core.environment:checking '/home/pranav/ros2_ws/install/learning_tf2_py' for CMake module files
+[2.007s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/pranav/ros2_ws/src/learning_tf2_py' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/pranav/ros2_ws/build/learning_tf2_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pranav/ros2_ws/install/learning_tf2_py/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/learning_tf2_py build --build-base /home/pranav/ros2_ws/build/learning_tf2_py/build install --record /home/pranav/ros2_ws/build/learning_tf2_py/install.log --single-version-externally-managed install_data
+[2.007s] Level 1:colcon.colcon_core.environment:checking '/home/pranav/ros2_ws/install/learning_tf2_py' for CMake config files
+[2.008s] Level 1:colcon.colcon_core.environment:checking '/home/pranav/ros2_ws/install/learning_tf2_py/lib'
+[2.008s] Level 1:colcon.colcon_core.environment:checking '/home/pranav/ros2_ws/install/learning_tf2_py/bin'
+[2.008s] Level 1:colcon.colcon_core.environment:checking '/home/pranav/ros2_ws/install/learning_tf2_py/lib/pkgconfig/learning_tf2_py.pc'
+[2.009s] Level 1:colcon.colcon_core.environment:checking '/home/pranav/ros2_ws/install/learning_tf2_py/lib/python3.12/site-packages'
+[2.009s] Level 1:colcon.colcon_core.shell:create_environment_hook('learning_tf2_py', 'pythonpath')
+[2.009s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/pranav/ros2_ws/install/learning_tf2_py/share/learning_tf2_py/hook/pythonpath.ps1'
+[2.010s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/pranav/ros2_ws/install/learning_tf2_py/share/learning_tf2_py/hook/pythonpath.dsv'
+[2.010s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/pranav/ros2_ws/install/learning_tf2_py/share/learning_tf2_py/hook/pythonpath.sh'
+[2.011s] Level 1:colcon.colcon_core.environment:checking '/home/pranav/ros2_ws/install/learning_tf2_py/bin'
+[2.011s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(learning_tf2_py)
+[2.011s] INFO:colcon.colcon_core.shell:Creating package script '/home/pranav/ros2_ws/install/learning_tf2_py/share/learning_tf2_py/package.ps1'
+[2.012s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/pranav/ros2_ws/install/learning_tf2_py/share/learning_tf2_py/package.dsv'
+[2.012s] INFO:colcon.colcon_core.shell:Creating package script '/home/pranav/ros2_ws/install/learning_tf2_py/share/learning_tf2_py/package.sh'
+[2.013s] INFO:colcon.colcon_core.shell:Creating package script '/home/pranav/ros2_ws/install/learning_tf2_py/share/learning_tf2_py/package.bash'
+[2.013s] INFO:colcon.colcon_core.shell:Creating package script '/home/pranav/ros2_ws/install/learning_tf2_py/share/learning_tf2_py/package.zsh'
+[2.014s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/pranav/ros2_ws/install/learning_tf2_py/share/colcon-core/packages/learning_tf2_py)
+[2.048s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/pranav/ros2_ws/src/turtlesim_catch_them_all': CMAKE_PREFIX_PATH=/home/pranav/ros2_ws/install/my_robot_interfaces:/home/pranav/ros2_ws/install/my_robot_bringup:/home/pranav/ros2_ws/install/my_robot_description:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/pranav/ros2_ws/build/turtlesim_catch_them_all/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pranav/ros2_ws/install/turtlesim_catch_them_all/lib/python3.12/site-packages:/home/pranav/ros2_ws/install/my_robot_interfaces/lib/python3.12/site-packages:/home/pranav/ros2_ws/install/turtlesim_catch_them_all/lib/python3.12/site-packages:/home/pranav/ros2_ws/install/my_py_pkg/lib/python3.12/site-packages:/home/pranav/ros2_ws/install/learning_tf2_py/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/turtlesim_catch_them_all build --build-base /home/pranav/ros2_ws/build/turtlesim_catch_them_all/build install --record /home/pranav/ros2_ws/build/turtlesim_catch_them_all/install.log --single-version-externally-managed install_data
+[2.049s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/pranav/ros2_ws/src/my_py_pkg': CMAKE_PREFIX_PATH=/home/pranav/ros2_ws/install/my_robot_interfaces:/home/pranav/ros2_ws/install/my_robot_bringup:/home/pranav/ros2_ws/install/my_robot_description:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/pranav/ros2_ws/build/my_py_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pranav/ros2_ws/install/my_py_pkg/lib/python3.12/site-packages:/home/pranav/ros2_ws/install/my_robot_interfaces/lib/python3.12/site-packages:/home/pranav/ros2_ws/install/turtlesim_catch_them_all/lib/python3.12/site-packages:/home/pranav/ros2_ws/install/my_py_pkg/lib/python3.12/site-packages:/home/pranav/ros2_ws/install/learning_tf2_py/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_py_pkg build --build-base /home/pranav/ros2_ws/build/my_py_pkg/build install --record /home/pranav/ros2_ws/build/my_py_pkg/install.log --single-version-externally-managed install_data
+[2.661s] Level 1:colcon.colcon_core.environment:checking '/home/pranav/ros2_ws/install/my_py_pkg' for CMake module files
+[2.662s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/pranav/ros2_ws/src/my_py_pkg' returned '0': CMAKE_PREFIX_PATH=/home/pranav/ros2_ws/install/my_robot_interfaces:/home/pranav/ros2_ws/install/my_robot_bringup:/home/pranav/ros2_ws/install/my_robot_description:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/pranav/ros2_ws/build/my_py_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pranav/ros2_ws/install/my_py_pkg/lib/python3.12/site-packages:/home/pranav/ros2_ws/install/my_robot_interfaces/lib/python3.12/site-packages:/home/pranav/ros2_ws/install/turtlesim_catch_them_all/lib/python3.12/site-packages:/home/pranav/ros2_ws/install/my_py_pkg/lib/python3.12/site-packages:/home/pranav/ros2_ws/install/learning_tf2_py/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_py_pkg build --build-base /home/pranav/ros2_ws/build/my_py_pkg/build install --record /home/pranav/ros2_ws/build/my_py_pkg/install.log --single-version-externally-managed install_data
+[2.662s] Level 1:colcon.colcon_core.environment:checking '/home/pranav/ros2_ws/install/my_py_pkg' for CMake config files
+[2.663s] Level 1:colcon.colcon_core.environment:checking '/home/pranav/ros2_ws/install/my_py_pkg/lib'
+[2.663s] Level 1:colcon.colcon_core.environment:checking '/home/pranav/ros2_ws/install/my_py_pkg/bin'
+[2.663s] Level 1:colcon.colcon_core.environment:checking '/home/pranav/ros2_ws/install/my_py_pkg/lib/pkgconfig/my_py_pkg.pc'
+[2.663s] Level 1:colcon.colcon_core.environment:checking '/home/pranav/ros2_ws/install/my_py_pkg/lib/python3.12/site-packages'
+[2.663s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_py_pkg', 'pythonpath')
+[2.664s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/pranav/ros2_ws/install/my_py_pkg/share/my_py_pkg/hook/pythonpath.ps1'
+[2.664s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/pranav/ros2_ws/install/my_py_pkg/share/my_py_pkg/hook/pythonpath.dsv'
+[2.665s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/pranav/ros2_ws/install/my_py_pkg/share/my_py_pkg/hook/pythonpath.sh'
+[2.665s] Level 1:colcon.colcon_core.environment:checking '/home/pranav/ros2_ws/install/my_py_pkg/bin'
+[2.665s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_py_pkg)
+[2.666s] INFO:colcon.colcon_core.shell:Creating package script '/home/pranav/ros2_ws/install/my_py_pkg/share/my_py_pkg/package.ps1'
+[2.666s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/pranav/ros2_ws/install/my_py_pkg/share/my_py_pkg/package.dsv'
+[2.667s] INFO:colcon.colcon_core.shell:Creating package script '/home/pranav/ros2_ws/install/my_py_pkg/share/my_py_pkg/package.sh'
+[2.667s] INFO:colcon.colcon_core.shell:Creating package script '/home/pranav/ros2_ws/install/my_py_pkg/share/my_py_pkg/package.bash'
+[2.667s] INFO:colcon.colcon_core.shell:Creating package script '/home/pranav/ros2_ws/install/my_py_pkg/share/my_py_pkg/package.zsh'
+[2.668s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/pranav/ros2_ws/install/my_py_pkg/share/colcon-core/packages/my_py_pkg)
+[2.668s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/pranav/ros2_ws/src/my_robot_bringup' with build type 'ament_cmake'
+[2.668s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/pranav/ros2_ws/src/my_robot_bringup'
+[2.668s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.668s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.673s] Level 1:colcon.colcon_core.environment:checking '/home/pranav/ros2_ws/install/turtlesim_catch_them_all' for CMake module files
+[2.674s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/pranav/ros2_ws/src/turtlesim_catch_them_all' returned '0': CMAKE_PREFIX_PATH=/home/pranav/ros2_ws/install/my_robot_interfaces:/home/pranav/ros2_ws/install/my_robot_bringup:/home/pranav/ros2_ws/install/my_robot_description:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/pranav/ros2_ws/build/turtlesim_catch_them_all/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pranav/ros2_ws/install/turtlesim_catch_them_all/lib/python3.12/site-packages:/home/pranav/ros2_ws/install/my_robot_interfaces/lib/python3.12/site-packages:/home/pranav/ros2_ws/install/turtlesim_catch_them_all/lib/python3.12/site-packages:/home/pranav/ros2_ws/install/my_py_pkg/lib/python3.12/site-packages:/home/pranav/ros2_ws/install/learning_tf2_py/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/turtlesim_catch_them_all build --build-base /home/pranav/ros2_ws/build/turtlesim_catch_them_all/build install --record /home/pranav/ros2_ws/build/turtlesim_catch_them_all/install.log --single-version-externally-managed install_data
+[2.674s] Level 1:colcon.colcon_core.environment:checking '/home/pranav/ros2_ws/install/turtlesim_catch_them_all' for CMake config files
+[2.675s] Level 1:colcon.colcon_core.environment:checking '/home/pranav/ros2_ws/install/turtlesim_catch_them_all/lib'
+[2.675s] Level 1:colcon.colcon_core.environment:checking '/home/pranav/ros2_ws/install/turtlesim_catch_them_all/bin'
+[2.675s] Level 1:colcon.colcon_core.environment:checking '/home/pranav/ros2_ws/install/turtlesim_catch_them_all/lib/pkgconfig/turtlesim_catch_them_all.pc'
+[2.675s] Level 1:colcon.colcon_core.environment:checking '/home/pranav/ros2_ws/install/turtlesim_catch_them_all/lib/python3.12/site-packages'
+[2.676s] Level 1:colcon.colcon_core.shell:create_environment_hook('turtlesim_catch_them_all', 'pythonpath')
+[2.676s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/pranav/ros2_ws/install/turtlesim_catch_them_all/share/turtlesim_catch_them_all/hook/pythonpath.ps1'
+[2.676s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/pranav/ros2_ws/install/turtlesim_catch_them_all/share/turtlesim_catch_them_all/hook/pythonpath.dsv'
+[2.677s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/pranav/ros2_ws/install/turtlesim_catch_them_all/share/turtlesim_catch_them_all/hook/pythonpath.sh'
+[2.677s] Level 1:colcon.colcon_core.environment:checking '/home/pranav/ros2_ws/install/turtlesim_catch_them_all/bin'
+[2.678s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(turtlesim_catch_them_all)
+[2.678s] INFO:colcon.colcon_core.shell:Creating package script '/home/pranav/ros2_ws/install/turtlesim_catch_them_all/share/turtlesim_catch_them_all/package.ps1'
+[2.679s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/pranav/ros2_ws/install/turtlesim_catch_them_all/share/turtlesim_catch_them_all/package.dsv'
+[2.679s] INFO:colcon.colcon_core.shell:Creating package script '/home/pranav/ros2_ws/install/turtlesim_catch_them_all/share/turtlesim_catch_them_all/package.sh'
+[2.680s] INFO:colcon.colcon_core.shell:Creating package script '/home/pranav/ros2_ws/install/turtlesim_catch_them_all/share/turtlesim_catch_them_all/package.bash'
+[2.680s] INFO:colcon.colcon_core.shell:Creating package script '/home/pranav/ros2_ws/install/turtlesim_catch_them_all/share/turtlesim_catch_them_all/package.zsh'
+[2.680s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/pranav/ros2_ws/install/turtlesim_catch_them_all/share/colcon-core/packages/turtlesim_catch_them_all)
+[2.684s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/pranav/ros2_ws/build/my_robot_bringup': AMENT_PREFIX_PATH=/home/pranav/ros2_ws/install/my_py_pkg:/home/pranav/ros2_ws/install/turtlesim_catch_them_all:/home/pranav/ros2_ws/install/my_robot_bringup:/home/pranav/ros2_ws/install/my_robot_interfaces:/home/pranav/ros2_ws/install/my_robot_description:/home/pranav/ros2_ws/install/learning_tf2_py:/opt/ros/jazzy CMAKE_PREFIX_PATH=/home/pranav/ros2_ws/install/my_robot_interfaces:/home/pranav/ros2_ws/install/my_robot_bringup:/home/pranav/ros2_ws/install/my_robot_description:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/pranav/ros2_ws/install/turtlesim_catch_them_all:/home/pranav/ros2_ws/install/my_py_pkg:/home/pranav/ros2_ws/install/learning_tf2_py:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/pranav/ros2_ws/install/my_py_pkg/lib/python3.12/site-packages:/home/pranav/ros2_ws/install/my_robot_interfaces/lib/python3.12/site-packages:/home/pranav/ros2_ws/install/turtlesim_catch_them_all/lib/python3.12/site-packages:/home/pranav/ros2_ws/install/learning_tf2_py/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --build /home/pranav/ros2_ws/build/my_robot_bringup -- -j16 -l16
+[2.756s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/pranav/ros2_ws/build/my_robot_bringup' returned '0': AMENT_PREFIX_PATH=/home/pranav/ros2_ws/install/my_py_pkg:/home/pranav/ros2_ws/install/turtlesim_catch_them_all:/home/pranav/ros2_ws/install/my_robot_bringup:/home/pranav/ros2_ws/install/my_robot_interfaces:/home/pranav/ros2_ws/install/my_robot_description:/home/pranav/ros2_ws/install/learning_tf2_py:/opt/ros/jazzy CMAKE_PREFIX_PATH=/home/pranav/ros2_ws/install/my_robot_interfaces:/home/pranav/ros2_ws/install/my_robot_bringup:/home/pranav/ros2_ws/install/my_robot_description:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/pranav/ros2_ws/install/turtlesim_catch_them_all:/home/pranav/ros2_ws/install/my_py_pkg:/home/pranav/ros2_ws/install/learning_tf2_py:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/pranav/ros2_ws/install/my_py_pkg/lib/python3.12/site-packages:/home/pranav/ros2_ws/install/my_robot_interfaces/lib/python3.12/site-packages:/home/pranav/ros2_ws/install/turtlesim_catch_them_all/lib/python3.12/site-packages:/home/pranav/ros2_ws/install/learning_tf2_py/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --build /home/pranav/ros2_ws/build/my_robot_bringup -- -j16 -l16
+[2.758s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/pranav/ros2_ws/build/my_robot_bringup': AMENT_PREFIX_PATH=/home/pranav/ros2_ws/install/my_py_pkg:/home/pranav/ros2_ws/install/turtlesim_catch_them_all:/home/pranav/ros2_ws/install/my_robot_bringup:/home/pranav/ros2_ws/install/my_robot_interfaces:/home/pranav/ros2_ws/install/my_robot_description:/home/pranav/ros2_ws/install/learning_tf2_py:/opt/ros/jazzy CMAKE_PREFIX_PATH=/home/pranav/ros2_ws/install/my_robot_interfaces:/home/pranav/ros2_ws/install/my_robot_bringup:/home/pranav/ros2_ws/install/my_robot_description:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/pranav/ros2_ws/install/turtlesim_catch_them_all:/home/pranav/ros2_ws/install/my_py_pkg:/home/pranav/ros2_ws/install/learning_tf2_py:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/pranav/ros2_ws/install/my_py_pkg/lib/python3.12/site-packages:/home/pranav/ros2_ws/install/my_robot_interfaces/lib/python3.12/site-packages:/home/pranav/ros2_ws/install/turtlesim_catch_them_all/lib/python3.12/site-packages:/home/pranav/ros2_ws/install/learning_tf2_py/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --install /home/pranav/ros2_ws/build/my_robot_bringup
+[2.798s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_robot_bringup)
+[2.798s] Level 1:colcon.colcon_core.environment:checking '/home/pranav/ros2_ws/install/my_robot_bringup' for CMake module files
+[2.799s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/pranav/ros2_ws/build/my_robot_bringup' returned '0': AMENT_PREFIX_PATH=/home/pranav/ros2_ws/install/my_py_pkg:/home/pranav/ros2_ws/install/turtlesim_catch_them_all:/home/pranav/ros2_ws/install/my_robot_bringup:/home/pranav/ros2_ws/install/my_robot_interfaces:/home/pranav/ros2_ws/install/my_robot_description:/home/pranav/ros2_ws/install/learning_tf2_py:/opt/ros/jazzy CMAKE_PREFIX_PATH=/home/pranav/ros2_ws/install/my_robot_interfaces:/home/pranav/ros2_ws/install/my_robot_bringup:/home/pranav/ros2_ws/install/my_robot_description:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/pranav/ros2_ws/install/turtlesim_catch_them_all:/home/pranav/ros2_ws/install/my_py_pkg:/home/pranav/ros2_ws/install/learning_tf2_py:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/pranav/ros2_ws/install/my_py_pkg/lib/python3.12/site-packages:/home/pranav/ros2_ws/install/my_robot_interfaces/lib/python3.12/site-packages:/home/pranav/ros2_ws/install/turtlesim_catch_them_all/lib/python3.12/site-packages:/home/pranav/ros2_ws/install/learning_tf2_py/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --install /home/pranav/ros2_ws/build/my_robot_bringup
+[2.800s] Level 1:colcon.colcon_core.environment:checking '/home/pranav/ros2_ws/install/my_robot_bringup' for CMake config files
+[2.801s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_robot_bringup', 'cmake_prefix_path')
+[2.801s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/pranav/ros2_ws/install/my_robot_bringup/share/my_robot_bringup/hook/cmake_prefix_path.ps1'
+[2.802s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/pranav/ros2_ws/install/my_robot_bringup/share/my_robot_bringup/hook/cmake_prefix_path.dsv'
+[2.803s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/pranav/ros2_ws/install/my_robot_bringup/share/my_robot_bringup/hook/cmake_prefix_path.sh'
+[2.804s] Level 1:colcon.colcon_core.environment:checking '/home/pranav/ros2_ws/install/my_robot_bringup/bin'
+[2.804s] Level 1:colcon.colcon_core.environment:checking '/home/pranav/ros2_ws/install/my_robot_bringup/lib/pkgconfig/my_robot_bringup.pc'
+[2.804s] Level 1:colcon.colcon_core.environment:checking '/home/pranav/ros2_ws/install/my_robot_bringup/lib/python3.12/site-packages'
+[2.805s] Level 1:colcon.colcon_core.environment:checking '/home/pranav/ros2_ws/install/my_robot_bringup/bin'
+[2.806s] INFO:colcon.colcon_core.shell:Creating package script '/home/pranav/ros2_ws/install/my_robot_bringup/share/my_robot_bringup/package.ps1'
+[2.807s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/pranav/ros2_ws/install/my_robot_bringup/share/my_robot_bringup/package.dsv'
+[2.808s] INFO:colcon.colcon_core.shell:Creating package script '/home/pranav/ros2_ws/install/my_robot_bringup/share/my_robot_bringup/package.sh'
+[2.808s] INFO:colcon.colcon_core.shell:Creating package script '/home/pranav/ros2_ws/install/my_robot_bringup/share/my_robot_bringup/package.bash'
+[2.809s] INFO:colcon.colcon_core.shell:Creating package script '/home/pranav/ros2_ws/install/my_robot_bringup/share/my_robot_bringup/package.zsh'
+[2.810s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/pranav/ros2_ws/install/my_robot_bringup/share/colcon-core/packages/my_robot_bringup)
+[2.812s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_robot_bringup)
+[2.812s] Level 1:colcon.colcon_core.environment:checking '/home/pranav/ros2_ws/install/my_robot_bringup' for CMake module files
+[2.813s] Level 1:colcon.colcon_core.environment:checking '/home/pranav/ros2_ws/install/my_robot_bringup' for CMake config files
+[2.813s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_robot_bringup', 'cmake_prefix_path')
+[2.813s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/pranav/ros2_ws/install/my_robot_bringup/share/my_robot_bringup/hook/cmake_prefix_path.ps1'
+[2.814s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/pranav/ros2_ws/install/my_robot_bringup/share/my_robot_bringup/hook/cmake_prefix_path.dsv'
+[2.815s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/pranav/ros2_ws/install/my_robot_bringup/share/my_robot_bringup/hook/cmake_prefix_path.sh'
+[2.816s] Level 1:colcon.colcon_core.environment:checking '/home/pranav/ros2_ws/install/my_robot_bringup/bin'
+[2.816s] Level 1:colcon.colcon_core.environment:checking '/home/pranav/ros2_ws/install/my_robot_bringup/lib/pkgconfig/my_robot_bringup.pc'
+[2.816s] Level 1:colcon.colcon_core.environment:checking '/home/pranav/ros2_ws/install/my_robot_bringup/lib/python3.12/site-packages'
+[2.817s] Level 1:colcon.colcon_core.environment:checking '/home/pranav/ros2_ws/install/my_robot_bringup/bin'
+[2.818s] INFO:colcon.colcon_core.shell:Creating package script '/home/pranav/ros2_ws/install/my_robot_bringup/share/my_robot_bringup/package.ps1'
+[2.818s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/pranav/ros2_ws/install/my_robot_bringup/share/my_robot_bringup/package.dsv'
+[2.819s] INFO:colcon.colcon_core.shell:Creating package script '/home/pranav/ros2_ws/install/my_robot_bringup/share/my_robot_bringup/package.sh'
+[2.820s] INFO:colcon.colcon_core.shell:Creating package script '/home/pranav/ros2_ws/install/my_robot_bringup/share/my_robot_bringup/package.bash'
+[2.821s] INFO:colcon.colcon_core.shell:Creating package script '/home/pranav/ros2_ws/install/my_robot_bringup/share/my_robot_bringup/package.zsh'
+[2.821s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/pranav/ros2_ws/install/my_robot_bringup/share/colcon-core/packages/my_robot_bringup)
+[2.822s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[2.822s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[2.822s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[2.822s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[2.836s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[2.837s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[2.837s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[2.876s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[2.876s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/pranav/ros2_ws/install/local_setup.ps1'
+[2.878s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/pranav/ros2_ws/install/_local_setup_util_ps1.py'
+[2.881s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/pranav/ros2_ws/install/setup.ps1'
+[2.883s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/pranav/ros2_ws/install/local_setup.sh'
+[2.884s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/pranav/ros2_ws/install/_local_setup_util_sh.py'
+[2.886s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/pranav/ros2_ws/install/setup.sh'
+[2.888s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/pranav/ros2_ws/install/local_setup.bash'
+[2.889s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/pranav/ros2_ws/install/setup.bash'
+[2.892s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/pranav/ros2_ws/install/local_setup.zsh'
+[2.893s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/pranav/ros2_ws/install/setup.zsh'

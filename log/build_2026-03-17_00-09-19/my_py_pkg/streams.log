@@ -1,0 +1,73 @@
+[0.524s] Invoking command in '/home/pranav/ros2_ws/build/my_py_pkg': CMAKE_PREFIX_PATH=/home/pranav/ros2_ws/install/my_robot_interfaces:/home/pranav/ros2_ws/install/my_robot_bringup:/home/pranav/ros2_ws/install/my_robot_description:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/pranav/ros2_ws/build/my_py_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pranav/ros2_ws/install/my_py_pkg/lib/python3.12/site-packages:/home/pranav/ros2_ws/install/my_robot_interfaces/lib/python3.12/site-packages:/home/pranav/ros2_ws/install/turtlesim_catch_them_all/lib/python3.12/site-packages:/home/pranav/ros2_ws/build/my_py_pkg:/home/pranav/ros2_ws/install/my_py_pkg/lib/python3.12/site-packages:/home/pranav/ros2_ws/build/learning_tf2_py:/home/pranav/ros2_ws/install/learning_tf2_py/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/pranav/ros2_ws/build/my_py_pkg/build
+[0.716s] running develop
+[0.816s] /usr/lib/python3/dist-packages/setuptools/command/easy_install.py:363: UserWarning: Unbuilt egg for pytest-repeat [unknown version] (/usr/lib/python3/dist-packages)
+[0.816s]   self.local_index = Environment(self.shadow_path + sys.path)
+[0.836s] Removing /home/pranav/ros2_ws/install/my_py_pkg/lib/python3.12/site-packages/my-py-pkg.egg-link (link to .)
+[0.859s] Invoked command in '/home/pranav/ros2_ws/build/my_py_pkg' returned '0': CMAKE_PREFIX_PATH=/home/pranav/ros2_ws/install/my_robot_interfaces:/home/pranav/ros2_ws/install/my_robot_bringup:/home/pranav/ros2_ws/install/my_robot_description:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/pranav/ros2_ws/build/my_py_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pranav/ros2_ws/install/my_py_pkg/lib/python3.12/site-packages:/home/pranav/ros2_ws/install/my_robot_interfaces/lib/python3.12/site-packages:/home/pranav/ros2_ws/install/turtlesim_catch_them_all/lib/python3.12/site-packages:/home/pranav/ros2_ws/build/my_py_pkg:/home/pranav/ros2_ws/install/my_py_pkg/lib/python3.12/site-packages:/home/pranav/ros2_ws/build/learning_tf2_py:/home/pranav/ros2_ws/install/learning_tf2_py/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/pranav/ros2_ws/build/my_py_pkg/build
+[0.860s] Invoking command in '/home/pranav/ros2_ws/src/my_py_pkg': CMAKE_PREFIX_PATH=/home/pranav/ros2_ws/install/my_robot_interfaces:/home/pranav/ros2_ws/install/my_robot_bringup:/home/pranav/ros2_ws/install/my_robot_description:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/pranav/ros2_ws/build/my_py_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pranav/ros2_ws/install/my_py_pkg/lib/python3.12/site-packages:/home/pranav/ros2_ws/install/my_robot_interfaces/lib/python3.12/site-packages:/home/pranav/ros2_ws/install/turtlesim_catch_them_all/lib/python3.12/site-packages:/home/pranav/ros2_ws/build/my_py_pkg:/home/pranav/ros2_ws/install/my_py_pkg/lib/python3.12/site-packages:/home/pranav/ros2_ws/build/learning_tf2_py:/home/pranav/ros2_ws/install/learning_tf2_py/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_py_pkg build --build-base /home/pranav/ros2_ws/build/my_py_pkg/build install --record /home/pranav/ros2_ws/build/my_py_pkg/install.log --single-version-externally-managed install_data --force
+[1.029s] running egg_info
+[1.040s] writing ../../build/my_py_pkg/my_py_pkg.egg-info/PKG-INFO
+[1.040s] writing dependency_links to ../../build/my_py_pkg/my_py_pkg.egg-info/dependency_links.txt
+[1.041s] writing entry points to ../../build/my_py_pkg/my_py_pkg.egg-info/entry_points.txt
+[1.041s] writing requirements to ../../build/my_py_pkg/my_py_pkg.egg-info/requires.txt
+[1.041s] writing top-level names to ../../build/my_py_pkg/my_py_pkg.egg-info/top_level.txt
+[1.064s] reading manifest file '../../build/my_py_pkg/my_py_pkg.egg-info/SOURCES.txt'
+[1.067s] writing manifest file '../../build/my_py_pkg/my_py_pkg.egg-info/SOURCES.txt'
+[1.067s] running build
+[1.067s] running build_py
+[1.067s] creating /home/pranav/ros2_ws/build/my_py_pkg/build
+[1.067s] creating /home/pranav/ros2_ws/build/my_py_pkg/build/lib
+[1.067s] creating /home/pranav/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg
+[1.067s] copying my_py_pkg/add_two_ints_server.py -> /home/pranav/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg
+[1.067s] copying my_py_pkg/__init__.py -> /home/pranav/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg
+[1.067s] copying my_py_pkg/number_counter.py -> /home/pranav/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg
+[1.067s] copying my_py_pkg/subscrbier.py -> /home/pranav/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg
+[1.067s] copying my_py_pkg/led_panel.py -> /home/pranav/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg
+[1.067s] copying my_py_pkg/hardware_status_publisher.py -> /home/pranav/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg
+[1.067s] copying my_py_pkg/add_two_ints_client.py -> /home/pranav/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg
+[1.067s] copying my_py_pkg/publisher.py -> /home/pranav/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg
+[1.067s] copying my_py_pkg/add_two_ints_client_no_opp.py -> /home/pranav/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg
+[1.067s] copying my_py_pkg/battery.py -> /home/pranav/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg
+[1.067s] copying my_py_pkg/robot_news_station.py -> /home/pranav/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg
+[1.067s] running install
+[1.072s] running install_lib
+[1.083s] creating /home/pranav/ros2_ws/install/my_py_pkg/lib/python3.12/site-packages/my_py_pkg
+[1.083s] copying /home/pranav/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg/add_two_ints_server.py -> /home/pranav/ros2_ws/install/my_py_pkg/lib/python3.12/site-packages/my_py_pkg
+[1.084s] copying /home/pranav/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg/__init__.py -> /home/pranav/ros2_ws/install/my_py_pkg/lib/python3.12/site-packages/my_py_pkg
+[1.084s] copying /home/pranav/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg/number_counter.py -> /home/pranav/ros2_ws/install/my_py_pkg/lib/python3.12/site-packages/my_py_pkg
+[1.084s] copying /home/pranav/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg/subscrbier.py -> /home/pranav/ros2_ws/install/my_py_pkg/lib/python3.12/site-packages/my_py_pkg
+[1.084s] copying /home/pranav/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg/led_panel.py -> /home/pranav/ros2_ws/install/my_py_pkg/lib/python3.12/site-packages/my_py_pkg
+[1.084s] copying /home/pranav/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg/hardware_status_publisher.py -> /home/pranav/ros2_ws/install/my_py_pkg/lib/python3.12/site-packages/my_py_pkg
+[1.084s] copying /home/pranav/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg/add_two_ints_client.py -> /home/pranav/ros2_ws/install/my_py_pkg/lib/python3.12/site-packages/my_py_pkg
+[1.084s] copying /home/pranav/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg/publisher.py -> /home/pranav/ros2_ws/install/my_py_pkg/lib/python3.12/site-packages/my_py_pkg
+[1.084s] copying /home/pranav/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg/add_two_ints_client_no_opp.py -> /home/pranav/ros2_ws/install/my_py_pkg/lib/python3.12/site-packages/my_py_pkg
+[1.084s] copying /home/pranav/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg/battery.py -> /home/pranav/ros2_ws/install/my_py_pkg/lib/python3.12/site-packages/my_py_pkg
+[1.084s] copying /home/pranav/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg/robot_news_station.py -> /home/pranav/ros2_ws/install/my_py_pkg/lib/python3.12/site-packages/my_py_pkg
+[1.084s] byte-compiling /home/pranav/ros2_ws/install/my_py_pkg/lib/python3.12/site-packages/my_py_pkg/add_two_ints_server.py to add_two_ints_server.cpython-312.pyc
+[1.084s] byte-compiling /home/pranav/ros2_ws/install/my_py_pkg/lib/python3.12/site-packages/my_py_pkg/__init__.py to __init__.cpython-312.pyc
+[1.084s] byte-compiling /home/pranav/ros2_ws/install/my_py_pkg/lib/python3.12/site-packages/my_py_pkg/number_counter.py to number_counter.cpython-312.pyc
+[1.085s] byte-compiling /home/pranav/ros2_ws/install/my_py_pkg/lib/python3.12/site-packages/my_py_pkg/subscrbier.py to subscrbier.cpython-312.pyc
+[1.085s] byte-compiling /home/pranav/ros2_ws/install/my_py_pkg/lib/python3.12/site-packages/my_py_pkg/led_panel.py to led_panel.cpython-312.pyc
+[1.085s] byte-compiling /home/pranav/ros2_ws/install/my_py_pkg/lib/python3.12/site-packages/my_py_pkg/hardware_status_publisher.py to hardware_status_publisher.cpython-312.pyc
+[1.086s] byte-compiling /home/pranav/ros2_ws/install/my_py_pkg/lib/python3.12/site-packages/my_py_pkg/add_two_ints_client.py to add_two_ints_client.cpython-312.pyc
+[1.086s] byte-compiling /home/pranav/ros2_ws/install/my_py_pkg/lib/python3.12/site-packages/my_py_pkg/publisher.py to publisher.cpython-312.pyc
+[1.086s] byte-compiling /home/pranav/ros2_ws/install/my_py_pkg/lib/python3.12/site-packages/my_py_pkg/add_two_ints_client_no_opp.py to add_two_ints_client_no_opp.cpython-312.pyc
+[1.086s] byte-compiling /home/pranav/ros2_ws/install/my_py_pkg/lib/python3.12/site-packages/my_py_pkg/battery.py to battery.cpython-312.pyc
+[1.087s] byte-compiling /home/pranav/ros2_ws/install/my_py_pkg/lib/python3.12/site-packages/my_py_pkg/robot_news_station.py to robot_news_station.cpython-312.pyc
+[1.087s] running install_data
+[1.087s] copying resource/my_py_pkg -> /home/pranav/ros2_ws/install/my_py_pkg/share/ament_index/resource_index/packages
+[1.088s] copying package.xml -> /home/pranav/ros2_ws/install/my_py_pkg/share/my_py_pkg
+[1.088s] running install_egg_info
+[1.101s] Copying ../../build/my_py_pkg/my_py_pkg.egg-info to /home/pranav/ros2_ws/install/my_py_pkg/lib/python3.12/site-packages/my_py_pkg-0.0.0-py3.12.egg-info
+[1.103s] running install_scripts
+[1.182s] Installing add_two_ints_client script to /home/pranav/ros2_ws/install/my_py_pkg/lib/my_py_pkg
+[1.182s] Installing add_two_ints_client_no_opp script to /home/pranav/ros2_ws/install/my_py_pkg/lib/my_py_pkg
+[1.182s] Installing add_two_ints_server script to /home/pranav/ros2_ws/install/my_py_pkg/lib/my_py_pkg
+[1.182s] Installing battery script to /home/pranav/ros2_ws/install/my_py_pkg/lib/my_py_pkg
+[1.182s] Installing hardware_status_publisher script to /home/pranav/ros2_ws/install/my_py_pkg/lib/my_py_pkg
+[1.182s] Installing led_panel script to /home/pranav/ros2_ws/install/my_py_pkg/lib/my_py_pkg
+[1.182s] Installing publisher script to /home/pranav/ros2_ws/install/my_py_pkg/lib/my_py_pkg
+[1.183s] Installing robot_news_station script to /home/pranav/ros2_ws/install/my_py_pkg/lib/my_py_pkg
+[1.183s] Installing subscriber script to /home/pranav/ros2_ws/install/my_py_pkg/lib/my_py_pkg
+[1.183s] writing list of installed files to '/home/pranav/ros2_ws/build/my_py_pkg/install.log'
+[1.202s] Invoked command in '/home/pranav/ros2_ws/src/my_py_pkg' returned '0': CMAKE_PREFIX_PATH=/home/pranav/ros2_ws/install/my_robot_interfaces:/home/pranav/ros2_ws/install/my_robot_bringup:/home/pranav/ros2_ws/install/my_robot_description:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/pranav/ros2_ws/build/my_py_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pranav/ros2_ws/install/my_py_pkg/lib/python3.12/site-packages:/home/pranav/ros2_ws/install/my_robot_interfaces/lib/python3.12/site-packages:/home/pranav/ros2_ws/install/turtlesim_catch_them_all/lib/python3.12/site-packages:/home/pranav/ros2_ws/build/my_py_pkg:/home/pranav/ros2_ws/install/my_py_pkg/lib/python3.12/site-packages:/home/pranav/ros2_ws/build/learning_tf2_py:/home/pranav/ros2_ws/install/learning_tf2_py/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_py_pkg build --build-base /home/pranav/ros2_ws/build/my_py_pkg/build install --record /home/pranav/ros2_ws/build/my_py_pkg/install.log --single-version-externally-managed install_data --force

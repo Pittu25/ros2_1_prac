@@ -1,0 +1,9 @@
+[0.155s] Invoking command in '/home/pranav/ros2_ws/build/my_robot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pranav/ros2_ws/install/turtlesim_catch_them_all:/home/pranav/ros2_ws/install/my_py_pkg:/home/pranav/ros2_ws/install/learning_tf2_py:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/pranav/ros2_ws/src/my_robot_description -DCMAKE_INSTALL_PREFIX=/home/pranav/ros2_ws/install/my_robot_description
+[0.165s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.325s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.331s] -- Found ament_lint_auto: 0.17.4 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[0.405s] -- Added test 'lint_cmake' to check CMake code style
+[0.406s] -- Added test 'xmllint' to check XML markup files
+[0.407s] -- Configuring done (0.2s)
+[0.412s] -- Generating done (0.0s)
+[0.413s] -- Build files have been written to: /home/pranav/ros2_ws/build/my_robot_description

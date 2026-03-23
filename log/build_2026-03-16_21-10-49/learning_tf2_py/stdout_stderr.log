@@ -1,0 +1,24 @@
+running develop
+/usr/lib/python3/dist-packages/setuptools/command/easy_install.py:363: UserWarning: Unbuilt egg for pytest-repeat [unknown version] (/usr/lib/python3/dist-packages)
+  self.local_index = Environment(self.shadow_path + sys.path)
+running egg_info
+creating learning_tf2_py.egg-info
+writing learning_tf2_py.egg-info/PKG-INFO
+writing dependency_links to learning_tf2_py.egg-info/dependency_links.txt
+writing entry points to learning_tf2_py.egg-info/entry_points.txt
+writing requirements to learning_tf2_py.egg-info/requires.txt
+writing top-level names to learning_tf2_py.egg-info/top_level.txt
+writing manifest file 'learning_tf2_py.egg-info/SOURCES.txt'
+reading manifest file 'learning_tf2_py.egg-info/SOURCES.txt'
+writing manifest file 'learning_tf2_py.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/pranav/ros2_ws/install/learning_tf2_py/lib/python3.12/site-packages/learning-tf2-py.egg-link (link to .)
+Installing static_turtle_tf2_broadcaster script to /home/pranav/ros2_ws/install/learning_tf2_py/lib/learning_tf2_py
+
+Installed /home/pranav/ros2_ws/build/learning_tf2_py
+running symlink_data
+creating /home/pranav/ros2_ws/install/learning_tf2_py/share/ament_index
+creating /home/pranav/ros2_ws/install/learning_tf2_py/share/ament_index/resource_index
+creating /home/pranav/ros2_ws/install/learning_tf2_py/share/ament_index/resource_index/packages
+symbolically linking /home/pranav/ros2_ws/build/learning_tf2_py/resource/learning_tf2_py -> /home/pranav/ros2_ws/install/learning_tf2_py/share/ament_index/resource_index/packages
+symbolically linking /home/pranav/ros2_ws/build/learning_tf2_py/package.xml -> /home/pranav/ros2_ws/install/learning_tf2_py/share/learning_tf2_py

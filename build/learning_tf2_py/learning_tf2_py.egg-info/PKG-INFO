@@ -1,0 +1,9 @@
+Metadata-Version: 2.1
+Name: learning-tf2-py
+Version: 0.0.0
+Summary: TODO: Package description
+Maintainer: pranav
+Maintainer-email: pranav@todo.todo
+License: Apache-2.0
+Provides-Extra: test
+License-File: LICENSE

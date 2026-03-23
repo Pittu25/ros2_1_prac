@@ -1,0 +1,54 @@
+[0.012s] Invoking command in '/home/pranav/ros2_ws/src/build/my_robot_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pranav/ros2_ws/install/turtlesim_catch_them_all:/home/pranav/ros2_ws/install/my_py_pkg:/home/pranav/ros2_ws/install/learning_tf2_py:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(cv_env) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/pranav/ros2_ws/src/my_robot_interfaces -DCMAKE_INSTALL_PREFIX=/home/pranav/ros2_ws/src/install/my_robot_interfaces
+[0.185s] -- The C compiler identification is GNU 13.3.0
+[0.185s] -- The CXX compiler identification is GNU 13.3.0
+[0.185s] -- Detecting C compiler ABI info
+[0.259s] -- Detecting C compiler ABI info - done
+[0.267s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.267s] -- Detecting C compile features
+[0.268s] -- Detecting C compile features - done
+[0.276s] -- Detecting CXX compiler ABI info
+[0.346s] -- Detecting CXX compiler ABI info - done
+[0.354s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.354s] -- Detecting CXX compile features
+[0.354s] -- Detecting CXX compile features - done
+[0.359s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.447s] -- Found Python3: /home/pranav/mambaforge/envs/cv_env/bin/python3 (found version "3.10.20") found components: Interpreter 
+[0.523s] -- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+[0.529s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.585s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.625s] -- Found rosidl_adapter: 4.6.7 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[0.752s] [31mCMake Error at /opt/ros/jazzy/share/rosidl_adapter/cmake/rosidl_adapt_interfaces.cmake:57 (message):
+[0.752s]   execute_process(/home/pranav/mambaforge/envs/cv_env/bin/python3 -m
+[0.752s]   rosidl_adapter --package-name my_robot_interfaces --arguments-file
+[0.752s]   /home/pranav/ros2_ws/src/build/my_robot_interfaces/rosidl_adapter__arguments__my_robot_interfaces.json
+[0.752s]   --output-dir
+[0.752s]   /home/pranav/ros2_ws/src/build/my_robot_interfaces/rosidl_adapter/my_robot_interfaces
+[0.752s]   --output-file
+[0.752s]   /home/pranav/ros2_ws/src/build/my_robot_interfaces/rosidl_adapter/my_robot_interfaces.idls)
+[0.752s]   returned error code 1:
+[0.752s] 
+[0.752s]   Traceback (most recent call last):
+[0.753s] 
+[0.753s]     File "/home/pranav/mambaforge/envs/cv_env/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+[0.753s]       return _run_code(code, main_globals, None,
+[0.753s]     File "/home/pranav/mambaforge/envs/cv_env/lib/python3.10/runpy.py", line 86, in _run_code
+[0.753s]       exec(code, run_globals)
+[0.753s]     File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_adapter/__main__.py", line 19, in <module>
+[0.753s]       sys.exit(main())
+[0.753s]     File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_adapter/main.py", line 53, in main
+[0.753s]       abs_idl_file = convert_to_idl(
+[0.753s]     File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_adapter/__init__.py", line 18, in convert_to_idl
+[0.753s]       from rosidl_adapter.msg import convert_msg_to_idl
+[0.753s]     File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_adapter/msg/__init__.py", line 16, in <module>
+[0.753s]       from rosidl_adapter.resource import expand_template
+[0.753s]     File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_adapter/resource/__init__.py", line 19, in <module>
+[0.753s]       import em
+[0.753s] 
+[0.753s]   ModuleNotFoundError: No module named 'em'
+[0.753s] 
+[0.753s] Call Stack (most recent call first):
+[0.753s]   /opt/ros/jazzy/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:132 (rosidl_adapt_interfaces)
+[0.753s]   CMakeLists.txt:13 (rosidl_generate_interfaces)
+[0.753s] 
+[0.754s] [0m
+[0.754s] -- Configuring incomplete, errors occurred!

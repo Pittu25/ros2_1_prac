@@ -1,0 +1,26 @@
+[0.667s] Invoking command in '/home/pranav/ros2_ws/build/learning_tf2_py': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/pranav/ros2_ws/build/learning_tf2_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pranav/ros2_ws/install/learning_tf2_py/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/pranav/ros2_ws/build/learning_tf2_py/build --no-deps symlink_data
+[0.879s] running develop
+[0.975s] /usr/lib/python3/dist-packages/setuptools/command/easy_install.py:363: UserWarning: Unbuilt egg for pytest-repeat [unknown version] (/usr/lib/python3/dist-packages)
+[0.976s]   self.local_index = Environment(self.shadow_path + sys.path)
+[0.995s] running egg_info
+[0.995s] creating learning_tf2_py.egg-info
+[1.007s] writing learning_tf2_py.egg-info/PKG-INFO
+[1.007s] writing dependency_links to learning_tf2_py.egg-info/dependency_links.txt
+[1.007s] writing entry points to learning_tf2_py.egg-info/entry_points.txt
+[1.007s] writing requirements to learning_tf2_py.egg-info/requires.txt
+[1.007s] writing top-level names to learning_tf2_py.egg-info/top_level.txt
+[1.007s] writing manifest file 'learning_tf2_py.egg-info/SOURCES.txt'
+[1.031s] reading manifest file 'learning_tf2_py.egg-info/SOURCES.txt'
+[1.031s] writing manifest file 'learning_tf2_py.egg-info/SOURCES.txt'
+[1.043s] running build_ext
+[1.043s] Creating /home/pranav/ros2_ws/install/learning_tf2_py/lib/python3.12/site-packages/learning-tf2-py.egg-link (link to .)
+[1.044s] Installing static_turtle_tf2_broadcaster script to /home/pranav/ros2_ws/install/learning_tf2_py/lib/learning_tf2_py
+[1.044s] 
+[1.044s] Installed /home/pranav/ros2_ws/build/learning_tf2_py
+[1.044s] running symlink_data
+[1.044s] creating /home/pranav/ros2_ws/install/learning_tf2_py/share/ament_index
+[1.044s] creating /home/pranav/ros2_ws/install/learning_tf2_py/share/ament_index/resource_index
+[1.044s] creating /home/pranav/ros2_ws/install/learning_tf2_py/share/ament_index/resource_index/packages
+[1.044s] symbolically linking /home/pranav/ros2_ws/build/learning_tf2_py/resource/learning_tf2_py -> /home/pranav/ros2_ws/install/learning_tf2_py/share/ament_index/resource_index/packages
+[1.045s] symbolically linking /home/pranav/ros2_ws/build/learning_tf2_py/package.xml -> /home/pranav/ros2_ws/install/learning_tf2_py/share/learning_tf2_py
+[1.069s] Invoked command in '/home/pranav/ros2_ws/build/learning_tf2_py' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/pranav/ros2_ws/build/learning_tf2_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pranav/ros2_ws/install/learning_tf2_py/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/pranav/ros2_ws/build/learning_tf2_py/build --no-deps symlink_data

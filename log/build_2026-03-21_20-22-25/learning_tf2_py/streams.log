@@ -1,0 +1,22 @@
+[1.249s] Invoking command in '/home/pranav/ros2_ws/src/learning_tf2_py': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/pranav/ros2_ws/build/learning_tf2_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pranav/ros2_ws/install/learning_tf2_py/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/learning_tf2_py build --build-base /home/pranav/ros2_ws/build/learning_tf2_py/build install --record /home/pranav/ros2_ws/build/learning_tf2_py/install.log --single-version-externally-managed install_data
+[1.536s] running egg_info
+[1.557s] writing ../../build/learning_tf2_py/learning_tf2_py.egg-info/PKG-INFO
+[1.559s] writing dependency_links to ../../build/learning_tf2_py/learning_tf2_py.egg-info/dependency_links.txt
+[1.559s] writing entry points to ../../build/learning_tf2_py/learning_tf2_py.egg-info/entry_points.txt
+[1.559s] writing requirements to ../../build/learning_tf2_py/learning_tf2_py.egg-info/requires.txt
+[1.560s] writing top-level names to ../../build/learning_tf2_py/learning_tf2_py.egg-info/top_level.txt
+[1.609s] reading manifest file '../../build/learning_tf2_py/learning_tf2_py.egg-info/SOURCES.txt'
+[1.611s] adding license file 'LICENSE'
+[1.611s] writing manifest file '../../build/learning_tf2_py/learning_tf2_py.egg-info/SOURCES.txt'
+[1.611s] running build
+[1.612s] running build_py
+[1.613s] running install
+[1.620s] running install_lib
+[1.641s] running install_data
+[1.643s] running install_egg_info
+[1.664s] removing '/home/pranav/ros2_ws/install/learning_tf2_py/lib/python3.12/site-packages/learning_tf2_py-0.0.0-py3.12.egg-info' (and everything under it)
+[1.665s] Copying ../../build/learning_tf2_py/learning_tf2_py.egg-info to /home/pranav/ros2_ws/install/learning_tf2_py/lib/python3.12/site-packages/learning_tf2_py-0.0.0-py3.12.egg-info
+[1.665s] running install_scripts
+[1.809s] Installing static_turtle_tf2_broadcaster script to /home/pranav/ros2_ws/install/learning_tf2_py/lib/learning_tf2_py
+[1.811s] writing list of installed files to '/home/pranav/ros2_ws/build/learning_tf2_py/install.log'
+[1.860s] Invoked command in '/home/pranav/ros2_ws/src/learning_tf2_py' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/pranav/ros2_ws/build/learning_tf2_py/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pranav/ros2_ws/install/learning_tf2_py/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/learning_tf2_py build --build-base /home/pranav/ros2_ws/build/learning_tf2_py/build install --record /home/pranav/ros2_ws/build/learning_tf2_py/install.log --single-version-externally-managed install_data
